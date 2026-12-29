@@ -9,8 +9,8 @@
   --color-sage: #777b70;
 
   /* Typography */
-  --font-serif: var(--font-cormorant-garamond), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
 
   /* Zero-radius architectural geometry */
   --radius-none: 0px;
