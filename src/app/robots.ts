@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://atelierforme.concept/sitemap.xml",
+    sitemap: "https://atelier-forme-blush.vercel.app/sitemap.xml",
   };
 }
